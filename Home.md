@@ -69,20 +69,28 @@ A análise assintótica é uma aproximação do tempo de execução para **entra
 ### Qual é o processo da análise assintótica? Crie um exemplo.
 ![image](https://user-images.githubusercontent.com/37191196/57135221-01cd0b80-6d7f-11e9-9f8c-42be12261a1a.png)
 1. No primeiro caso define a variável f(n)
-2. 
-
+2. Identificar o componente de maior ordem.
+3. 6n³
+4. Ignorar os coeficientes.
+5. n³
 
 # 17 Problema
-### O que é a notacao assintótica?
+### O que é a notação assintótica?
+A notação assintótica ou notação Big-Oh é utilizada para descrever o relacionamento de _f(n) = O(n³)_
 
 # 18 Problema
-### O que é a notacao O-Grande ou Big-Oh?
+### O que é a notação O-Grande ou Big-Oh?
+A notação Big-Oh diz que uma função é menor que ou igual a outra função g(n).
 
 # 19 Problema
 ### Qual é a definicao formal da notacao O-Grande?
+Formalmente é definido a notação do Big-Oh como: _R+_ onde ele é o conjunto dos números reais negativos.
 
 # 20 Problema
 ### Crie um gráfico explicando a notacao O-grande. Utilize f(n) = 2n + 4. Qual é um valor possível para **n0**?
+![image](https://user-images.githubusercontent.com/37191196/57149381-f939fc80-6da1-11e9-9457-cb0aac0bee07.png)
+O valor para **n0** é 5 || 14.
+O valor representado no gráfico é a barra laranja.
 
 # 21 Problema
 ### O que é a notacao o-pequeno ou Little-Oh?
