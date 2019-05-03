@@ -63,9 +63,14 @@ Para cada valor de uma operação primitiva de um algoritmo **é atribuído o va
 
 # 15 Problema
 ### O que é análise assintótica? Qual é o seu objetivo?
+A análise assintótica é uma aproximação do tempo de execução para **entradas de dados grandes**; seu objetivo é descrever o comportamento de **limites**.
 
 # 16 Problema
 ### Qual é o processo da análise assintótica? Crie um exemplo.
+![image](https://user-images.githubusercontent.com/37191196/57135221-01cd0b80-6d7f-11e9-9f8c-42be12261a1a.png)
+1. No primeiro caso define a variável f(n)
+2. 
+
 
 # 17 Problema
 ### O que é a notacao assintótica?
