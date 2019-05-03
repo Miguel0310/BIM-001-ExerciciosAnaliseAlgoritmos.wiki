@@ -122,6 +122,25 @@ Notação do Little-Oh diz que uma função é menor que a outra função g(n). 
 
 ![image](https://user-images.githubusercontent.com/37191196/57163938-eb4ba200-6dc8-11e9-9b8c-f8f9760897d0.png)
 
-
 # 25 Problema
 ### Identifique o O-Grande dos algoritmos desenvolvidos nos Problemas 10 até 14.
+
+Problema 10
+f(n)=2 
+Big oh = 1 
+
+Problema 11
+f(n) = 3n+3 
+Big Oh = n 
+
+Problema 12
+f(n) = 4n+3 
+Big oh = n 
+
+Problema 13
+f(n) = 3n² + 2n + 3 
+Big oh = n² 
+
+Problema 14
+f(n) = 4n² + 2n + 2 
+Big oh = n²
