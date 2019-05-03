@@ -1,0 +1,106 @@
+# 1 Problema
+### Quais sao as duas caracterısticas mais comuns para analisar algoritmos?
+As duas características mais comuns para analisar um software para dizer se é bom ou ruim são: Tempo e Consumo de memória.
+
+# 2 Problema
+### Por que a medida de tempo em segundos nao representa qualificadamente o tempo de execucao de um algoritmo?
+Não é medida em tempo o software já que deve possuir certa independência entre a tecnología; o software e o hardware.
+
+# 3 Problema 
+### A medida de tempo de um algoritmo é realizada através de qual informacao?
+### O que pode afetá-la?
+A medição do tempo em representação a qualidade e estabilidade do software é feita mediante os passos do algoritmo que precisa para finalizar a sua execução.
+Pode afetá-la pelo ambiente do hardware em que ela é executada e o tamanho da entrada.
+
+# 4 Problema
+### Na análise de algoritmos, qual é o valor da base da funcao logarítmica e exponencial? Por que é escolhido este valor?
+A base da função logarítmica e exponencial é 2.
+A base 2 tem uma importância muito considerada na informática dada a codificação binária que utiliza.O algoritmo binário tem uma frequência de aparição grande no análise de algoritmos.
+Na funcao logarítmica é usada para descompor o número até chegar a uma base binária; no caso da funcao exponencial, um algoritmo que utiliza-lo é ligeramente melhor que uma operacao com **_n operacoes_** aninhadas
+
+# 5 Problema
+### O que é complexidade de tempo?
+É uma função que representa _o número máximo de passos_ de um algoritmo.
+
+# 6 Problema
+### Dado dois algoritmos A e B com as complexidades de tempo respectivamente f1 e f2, qual é o melhor algoritmo? O que indica qual é o melhor algoritmo?
+Considerando A e B dois algoritmos totalmentes diferentes, é selecionado o melhor aquele que é executado com menores números de passos à finalização da execução e aquele que tem uma menor complexidade de tempo.
+
+# 7 Problema
+### Em uma funcao de complexidade, o que representa o termo n?
+Em uma função de complexidade o termo _“n”_ é considerado como o comprimento da entrada.
+
+# 8 Problema
+### Quais sao as operacoes primitivas de um algoritmo?
+As operações primitivas de um algoritmo são:
+* Atribuição de valores a variáveis;
+* Chamadas de métodos;
+* Operações aritméticas;
+* Comparação de dois números;
+* Acesso a um arranjo;
+* Seguimento de uma referência para um objeto;
+* Retorno de um método.
+
+# 9 Problema
+### Qual é o valor de uma operacao primitiva de um algoritmo?
+Para cada valor de uma operação primitiva de um algoritmo **é atribuído o valor 1**.
+
+# 10 Problema
+### Desenvolva o pseudocódigo do algoritmo SOMA, que realiza a soma de dois números inteiros recebidos por parâmetro e tem como saída a resultado da operacao. Identifique a sua funcao de complexidade de tempo.
+
+
+# 11 Problema
+### Desenvolva o pseudocódigo do algoritmo SOMA VETOR,  que realiza a soma de todos os elementos de um vetor. O algoritmo recebe o vetor V e tem como saída o resultado.  Identifique a sua função de complexidade de tempo.
+
+# 12 Problema
+### Desenvolva o pseudocódigo do algoritmo CONTA EM  IMPARES, que realiza  a  contagem  de  números  ímpares  de  um  vetor.  O  algoritmo  recebe  o  vetor V  e  tem  como  saída  o  resultado.  Identifique  a  sua  fun¸c˜ao  de  complexidade  de tempo.
+
+# 13 Problema
+### Desenvolva o pseudocódigo do algoritmo SOMA MATRIZ, que realiza a soma de todos os elementos de uma matriz. O algoritmo recebe a matriz M e tem como saída o resultado.  Identifique a sua função de complexidade de tempo.
+
+# 14 Problema
+### Desenvolva  o  pseudocódigo  do  algoritmo  BUSCA MATRIZ,  que  identifica posição  x  e  y  de  um  elemento  em  uma  matriz.   O  algoritmo  recebe  a  matriz M e o valor V  e tem como saída a posição x e y .  Identifique a sua função de complexidade de tempo.
+
+# 15 Problema
+### O que é análise assintótica? Qual é o seu objetivo?
+
+# 16 Problema
+### Qual é o processo da análise assintótica? Crie um exemplo.
+
+# 17 Problema
+### O que é a notacao assintótica?
+
+# 18 Problema
+### O que é a notacao O-Grande ou Big-Oh?
+
+# 19 Problema
+### Qual é a definicao formal da notacao O-Grande?
+
+# 20 Problema
+### Crie um gráfico explicando a notacao O-grande. Utilize f(n) = 2n + 4. Qual é um valor possível para **n0**?
+
+# 21 Problema
+### O que é a notacao o-pequeno ou Little-Oh?
+
+# 22 Problema
+### Qual é a definicao formal da notacao o-pequeno?
+
+# 23 Problema
+### Crie um gráfico explicando a notacao o-pequeno.
+
+# 24 Problema
+### Passe a notacao O-grande e o-pequeno as funcoes abaixo:
+* A F(n) = n + 1
+* B F(n) = 8
+* C F(n) = 2n
+* 2 − 1
+* D F(n) = nlogn
+* E F(n) = 3n! + 2n
+* F F(n) = 3n
+* 3 + 2n
+* 2 + 4n + 6
+* G F(n) = 5n + 11
+* H F(n) = 3logn
+
+# 25 Problema
+### Identifique o O-Grande dos algoritmos desenvolvidos nos Problemas 10 até 14.
