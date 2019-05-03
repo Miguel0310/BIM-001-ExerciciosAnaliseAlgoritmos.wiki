@@ -102,6 +102,9 @@ Definição formal: f (n) = o (g (n)) significa que para todo c> 0 existe algum 
 
 # 23 Problema
 ### Crie um gráfico explicando a notacao o-pequeno.
+![image](https://user-images.githubusercontent.com/37191196/57163234-fb628200-6dc6-11e9-8244-35730167e848.png)
+Notação do Little-Oh diz que uma função é menor que a outra função g(n). Ou seja, f é dominada por g assintoticamente. A diferença entre Big-Oh e Little-Oh é análoga àquela entre ≤ e <.
+
 
 # 24 Problema
 ### Passe a notacao O-grande e o-pequeno as funcoes abaixo:
@@ -116,6 +119,9 @@ Definição formal: f (n) = o (g (n)) significa que para todo c> 0 existe algum 
 * 2 + 4n + 6
 * G F(n) = 5n + 11
 * H F(n) = 3logn
+
+![image](https://user-images.githubusercontent.com/37191196/57163938-eb4ba200-6dc8-11e9-9b8c-f8f9760897d0.png)
+
 
 # 25 Problema
 ### Identifique o O-Grande dos algoritmos desenvolvidos nos Problemas 10 até 14.
