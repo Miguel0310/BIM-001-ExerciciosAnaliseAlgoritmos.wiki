@@ -47,19 +47,75 @@ Para cada valor de uma operação primitiva de um algoritmo **é atribuído o va
 
 # 10 Problema
 ### Desenvolva o pseudocódigo do algoritmo SOMA, que realiza a soma de dois números inteiros recebidos por parâmetro e tem como saída a resultado da operacao. Identifique a sua funcao de complexidade de tempo.
-
+```
+1 - res <- a + b
+2 - retorna res;
+```
+f(n) = c1 . 1 + c2 . 1 
+f(n) = 1 + 1 
+f(n) = 2
 
 # 11 Problema
 ### Desenvolva o pseudocódigo do algoritmo SOMA VETOR,  que realiza a soma de todos os elementos de um vetor. O algoritmo recebe o vetor V e tem como saída o resultado.  Identifique a sua função de complexidade de tempo.
 
+```
+1 - aux <- 0;
+2 - N <- comprimento V;
+3 - para i <- 1 até N:
+4 -     soma <- aux+ V[i];
+5 -     i <- i + 1;
+6 - retorna soma;
+```
+O número de vezes no "for" assume o valor de n : 
+f(n) = c1 . 1 + c2 . 1 + c3 . n + c4 . n + c5 . n + c6 . 1 
+f(n) = 1 + 1 + n + n + n + 1 
+f(n) = 3n + 3
+
 # 12 Problema
 ### Desenvolva o pseudocódigo do algoritmo CONTA EM  IMPARES, que realiza  a  contagem  de  números  ímpares  de  um  vetor.  O  algoritmo  recebe  o  vetor V  e  tem  como  saída  o  resultado.  Identifique  a  sua  fun¸c˜ao  de  complexidade  de tempo.
+```
+1 - cont <- 0;
+2 - N < comprimento V;
+3 - para i <- 1 até N:
+4 - se V[i]%2 != 0:
+5 - cont <- cont + 1
+7 - i <- i + 1
+8 - retorna cont;
+```
+Acontece a mesma coisa que no problema anterior com o "for" e no condicional "if" ou "se" também assume o valor de n.
+f(n) = c1 . 1 + c2 . 1 + c3 . n + c4 . n + c5 . n + c6 . n + c7 . 1 
+f(n) = 1 + 1 + n + n + n + n + 1 
+f(n) = 4n + 3
 
 # 13 Problema
 ### Desenvolva o pseudocódigo do algoritmo SOMA MATRIZ, que realiza a soma de todos os elementos de uma matriz. O algoritmo recebe a matriz M e tem como saída o resultado.  Identifique a sua função de complexidade de tempo.
+```
+1 - soma <- 0;
+2 - N <- comprimento M;
+3 - para i <- até N:
+4 - para j <- 1 até N:
+5 - soma <- soma + M[i][j]
+6 - j <- j + 1
+7 - i <- i + 1
+8 - retorna soma;
+```
+f(n) = 1 + 1 + n + n * n + n * n + n * n + n + 1 
+f(n) = 3n² + 2n + 3
 
 # 14 Problema
 ### Desenvolva  o  pseudocódigo  do  algoritmo  BUSCA MATRIZ,  que  identifica posição  x  e  y  de  um  elemento  em  uma  matriz.   O  algoritmo  recebe  a  matriz M e o valor V  e tem como saída a posição x e y .  Identifique a sua função de complexidade de tempo.
+```
+1 - N <- comprimento M;
+2 - para i <- 1 até N:
+3 -     para j <- 1 até N:
+4 -     se M[i][j] = V:
+5 -         retorna M[i][j];
+6 -         j <- j + 1;
+7 -         i <- i + 1;
+8 - retorna M;
+```
+f(n) = 1 + n + n² + n² + n² + n² + n + 1 
+f(n) = 4n² + 2n + 2
 
 # 15 Problema
 ### O que é análise assintótica? Qual é o seu objetivo?
