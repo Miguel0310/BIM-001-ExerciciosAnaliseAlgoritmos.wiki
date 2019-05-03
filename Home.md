@@ -89,14 +89,16 @@ Formalmente é definido a notação do Big-Oh como: _R+_ onde ele é o conjunto 
 # 20 Problema
 ### Crie um gráfico explicando a notacao O-grande. Utilize f(n) = 2n + 4. Qual é um valor possível para **n0**?
 ![image](https://user-images.githubusercontent.com/37191196/57149381-f939fc80-6da1-11e9-9457-cb0aac0bee07.png)
-O valor para **n0** é 5 || 14.
+O valor para **n0** é n=5 || f(x)=14.
 O valor representado no gráfico é a barra laranja.
 
 # 21 Problema
 ### O que é a notacao o-pequeno ou Little-Oh?
+É uma notação a qual diz que uma função é menor que a outra.
 
 # 22 Problema
 ### Qual é a definicao formal da notacao o-pequeno?
+
 
 # 23 Problema
 ### Crie um gráfico explicando a notacao o-pequeno.
