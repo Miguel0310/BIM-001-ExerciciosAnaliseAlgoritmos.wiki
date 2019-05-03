@@ -98,7 +98,7 @@ O valor representado no gráfico é a barra laranja.
 
 # 22 Problema
 ### Qual é a definicao formal da notacao o-pequeno?
-
+Definição formal: f (n) = o (g (n)) significa que para todo c> 0 existe algum k> 0 tal que 0 ≤ f (n) <cg (n) para todo n ≥ k. O valor de k não deve depender de n, mas pode depender de c. Onde R+ é o conjunto dos reais não negativos.
 
 # 23 Problema
 ### Crie um gráfico explicando a notacao o-pequeno.
